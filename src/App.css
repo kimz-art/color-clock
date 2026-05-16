@@ -1,10 +1,14 @@
 h1 {
-  color: cadetblue;
+  color: black;
   text-align: center;
 }
 
 p {
   text-align: center;
   font-size: 24px;
-  color: coral;
+  color: gold;
+}
+body{
+  background-color: darkslategray;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
